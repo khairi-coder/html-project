@@ -1,0 +1,54 @@
+body{
+    background-color: blueviolet;
+    background-image: url(perfume.jpg.jpg);
+    background-size: contain;
+    min-width: 100px;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 100px;
+    text-shadow: 10px;
+}
+img{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+a:link{
+    color: white;
+    font-size: 30px;
+    text-decoration: underline;
+}
+a:visited{
+    color: white;
+}
+a:hover{
+    color: burlywood;
+}
+a:active{
+    color: black;
+}
+a:focus{
+    outline: 2px solid white;
+}
+h2{
+    color: white;
+    font-size: 100px;
+}
+p{
+    color: white;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    margin: 10px;
+}
+h3{
+     color: white;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    margin: 10px; 
+}
